@@ -4,6 +4,8 @@
 
 A small Mac app that converts EPUB books and puts them on a Kindle over USB.
 
+<img src="screenshot.png" width="440" alt="Kindle Drop window with a drop area for EPUB files and a list of books on the Kindle">
+
 ## Install
 
 You need an Apple Silicon Mac (M1 or newer) with macOS 14 or later. The download includes everything else.
