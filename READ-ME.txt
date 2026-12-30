@@ -1,0 +1,29 @@
+KINDLE DROP
+
+Puts EPUB books on a Kindle over USB. Needs an Apple Silicon Mac (M1 or newer)
+with macOS 14 or later. Nothing else to install.
+
+INSTALL
+1. Drag Kindle Drop into Applications.
+2. Open it. The first time, macOS will say it can't check the app, because it
+   isn't from the App Store or a registered developer. Click Done.
+3. Open System Settings > Privacy & Security, scroll down and click Open Anyway
+   next to Kindle Drop. You only need to do this once.
+
+USE
+1. Plug the Kindle in and unlock it.
+2. When the window says it's connected, drop EPUB files onto it.
+3. When each book says "Sent", quit Kindle Drop and unplug the Kindle.
+   If the Kindle shows up as a drive in Finder, eject it first.
+
+IF IT SAYS "NOT CONNECTED"
+Unplug the Kindle, plug it back in and unlock it. Some cables only charge, so
+try another one if that doesn't help.
+
+Copy-protected (DRM) books can't be converted.
+
+LICENSE
+This app includes a trimmed copy of calibre by Kovid Goyal (calibre-ebook.com),
+licensed under the GNU GPL v3. calibre's source: https://github.com/kovidgoyal/calibre
+Kindle Drop is shared under the same license. Its source is inside the app, in
+Contents/Resources/source.
