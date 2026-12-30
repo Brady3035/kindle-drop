@@ -8,7 +8,7 @@ APP="dist/dmg/Kindle Drop.app"; C="$APP/Contents"
 mkdir -p "$C/MacOS" "$C/Resources/source" "$C/Helpers"
 swiftc -O -swift-version 5 -parse-as-library -target arm64-apple-macos14.0 main.swift -o "$C/MacOS/KindleDrop"
 cp Info.plist "$C/"; cp AppIcon.icns helper.py "$C/Resources/"
-cp main.swift helper.py Info.plist icon.swift ./*.sh READ-ME.txt GPL-3.0.txt ../LICENSE "$C/Resources/source/"
+cp main.swift helper.py Info.plist icon.swift ./*.sh READ-ME.txt GPL-3.0.txt LICENSE "$C/Resources/source/"
 
 # calibre, minus the parts that converting and sending never touch
 H="$C/Helpers/calibre.app"
