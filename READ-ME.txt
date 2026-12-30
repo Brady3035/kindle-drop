@@ -25,5 +25,6 @@ Copy-protected (DRM) books can't be converted.
 LICENSE
 This app includes a trimmed copy of calibre by Kovid Goyal (calibre-ebook.com),
 licensed under the GNU GPL v3. calibre's source: https://github.com/kovidgoyal/calibre
-Kindle Drop is shared under the same license. Its source is inside the app, in
-Contents/Resources/source.
+This packaged app as a whole is shared under the same license. Kindle Drop's own
+source code is under the MIT License. That source and both licenses are inside
+the app, in Contents/Resources/source.
